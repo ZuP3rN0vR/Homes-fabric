@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "text": "Rename Home"
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "Enter the current and new home names."
+      },
+      "width": 300
+    }
+  ],
+  "inputs": [
+    {
+      "key": "old_name",
+      "type": "minecraft:text",
+      "label": {
+        "text": "Current name"
+      },
+      "max_length": 32
+    },
+    {
+      "key": "new_name",
+      "type": "minecraft:text",
+      "label": {
+        "text": "New name"
+      },
+      "max_length": 32
+    }
+  ],
+  "action": {
+    "label": {
+      "text": "Rename"
+    },
+    "action": {
+      "type": "dynamic/run_command",
+      "template": "renamehome \"$(old_name)\" \"$(new_name)\""
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "homes",
+  "version": "${version}",
+  "name": "Homes",
+  "description": "Save, teleport to, and share named homes on a server.",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "dev.homes.HomesMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": ">=0.169.0"
+  }
+}

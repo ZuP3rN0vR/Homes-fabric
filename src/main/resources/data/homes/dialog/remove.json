@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:confirmation",
+  "title": {
+    "text": "Remove Home"
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "Enter the home name. Removing it also revokes all shares."
+      },
+      "width": 300
+    }
+  ],
+  "inputs": [
+    {
+      "key": "name",
+      "type": "minecraft:text",
+      "label": {
+        "text": "Home name"
+      },
+      "max_length": 32
+    }
+  ],
+  "yes": {
+    "label": {
+      "text": "Remove"
+    },
+    "action": {
+      "type": "dynamic/run_command",
+      "template": "delhome \"$(name)\""
+    }
+  },
+  "no": {
+    "label": {
+      "text": "Cancel"
+    }
+  }
+}

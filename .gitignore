@@ -1,0 +1,13 @@
+.gradle/
+build/
+run/
+out/
+.idea/
+*.iml
+!src/test/
+!src/test/java/
+!src/test/java/dev/
+!src/test/java/dev/homes/
+!src/test/java/dev/homes/data/
+!src/test/java/dev/homes/data/HomeRecordTest.java
+minecraft fabric for testing/

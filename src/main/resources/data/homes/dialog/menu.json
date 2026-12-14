@@ -1,0 +1,74 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "Homes"
+  },
+  "external_title": {
+    "text": "Homes"
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "Create, find, share, and manage your homes."
+      },
+      "width": 310
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "text": "Create Home"
+      },
+      "tooltip": {
+        "text": "Save your current location as a named home."
+      },
+      "action": {
+        "type": "show_dialog",
+        "dialog": "homes:create"
+      }
+    },
+    {
+      "label": {
+        "text": "My Homes"
+      },
+      "tooltip": {
+        "text": "Open a scrollable list of your homes and their actions."
+      },
+      "action": {
+        "type": "run_command",
+        "command": "homes mine"
+      }
+    },
+    {
+      "label": {
+        "text": "Shared Homes"
+      },
+      "tooltip": {
+        "text": "Open a scrollable list of homes shared with you."
+      },
+      "action": {
+        "type": "run_command",
+        "command": "homes shared"
+      }
+    },
+    {
+      "label": {
+        "text": "List Home Shares"
+      },
+      "tooltip": {
+        "text": "See who can teleport to one of your homes."
+      },
+      "action": {
+        "type": "show_dialog",
+        "dialog": "homes:shares"
+      }
+    }
+  ],
+  "columns": 2,
+  "exit_action": {
+    "label": {
+      "text": "Close"
+    }
+  }
+}

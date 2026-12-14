@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "text": "Teleport to Shared Home"
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "Enter the owner's name and the shared home's name."
+      },
+      "width": 300
+    }
+  ],
+  "inputs": [
+    {
+      "key": "owner",
+      "type": "minecraft:text",
+      "label": {
+        "text": "Owner name"
+      },
+      "max_length": 16
+    },
+    {
+      "key": "name",
+      "type": "minecraft:text",
+      "label": {
+        "text": "Home name"
+      },
+      "max_length": 32
+    }
+  ],
+  "action": {
+    "label": {
+      "text": "Teleport"
+    },
+    "action": {
+      "type": "dynamic/run_command",
+      "template": "home shared \"$(owner)\" \"$(name)\""
+    }
+  }
+}
